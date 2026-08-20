@@ -1,6 +1,6 @@
 # Cloudflare Zero Trust — Laboratório de Testes
 
-Projeto de laboratório para testar o **Cloudflare Zero Trust** (Tunnel + Access) publicando dois sites de teste — um **público** e um **privado com autenticação** — hospedados localmente via **XAMPP**, além de acesso remoto (RDP) à máquina de testes.
+Projeto de laboratório para testar o **Cloudflare Zero Trust** (Tunnel + Access) publicando dois sites de teste, um **público** e um **privado com autenticação**, hospedados localmente via **XAMPP**, além de acesso remoto (RDP) à máquina de testes.
 
 ## 🎯 Objetivo
 
@@ -59,3 +59,7 @@ Exemplo de configuração de Virtual Hosts para o Apache do XAMPP. Direciona cad
 - Cloudflare Tunnel (`cloudflared`)
 - Cloudflare Access (Zero Trust)
 - DNS gerenciado pela Cloudflare
+
+## 🖼️ Imagens
+
+<img width="886" height="472" alt="image" src="https://github.com/user-attachments/assets/d8c50b7a-0b15-49c2-bc3f-054ee252f31c" />
