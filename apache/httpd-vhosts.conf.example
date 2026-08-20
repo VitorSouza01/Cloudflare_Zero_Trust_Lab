@@ -1,0 +1,20 @@
+# Exemplo de configuração de Virtual Hosts para o XAMPP (Apache)
+# Copie o conteúdo abaixo para: xampp/apache/conf/extra/httpd-vhosts.conf
+# Substitua "seu-dominio.com" pelo domínio real configurado na Cloudflare.
+# Depois de editar, reinicie o Apache pelo XAMPP Control Panel.
+
+<VirtualHost *:80>
+    ServerName publico.seu-dominio.com
+    DocumentRoot "C:/xampp/htdocs/public"
+    <Directory "C:/xampp/htdocs/public">
+        Require all granted
+    </Directory>
+</VirtualHost>
+
+<VirtualHost *:80>
+    ServerName privado.seu-dominio.com
+    DocumentRoot "C:/xampp/htdocs/private"
+    <Directory "C:/xampp/htdocs/private">
+        Require all granted
+    </Directory>
+</VirtualHost>
